@@ -1,0 +1,6 @@
+{
+  "name": "Axora - Global Fleet Intelligence",
+  "description": "A luxury, minimalist fleet management dashboard powered by Gemini AI. Feature-rich intelligence for resilient logistics and supply chain optimization.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI Assistant", "Real-time Fleet Mapping", "Compliance Tracking", "Fuel Anomaly Detection"]
+}
